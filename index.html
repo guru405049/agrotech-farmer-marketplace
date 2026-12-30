@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AgroTech - Farmer Marketplace</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<header><h1>🌾 AgroTech</h1><p>Farmers sell directly to consumers. No middleman.</p></header>
+<main>
+<section class="toolbar">
+<input id="search" placeholder="Search tomato, rice, mango...">
+<select id="category"><option value="">All categories</option><option>Vegetables</option><option>Fruits</option><option>Grains</option></select>
+<button onclick="showCart()">Cart (<span id="cartCount">0</span>)</button>
+</section>
+<section id="products" class="grid"></section>
+<section id="cartBox" hidden><h2>Your cart</h2><div id="cartItems"></div><p id="total"></p>
+<button onclick="checkout()">Place order (demo)</button><p id="msg"></p></section>
+</main><script src="app.js"></script></body></html>
